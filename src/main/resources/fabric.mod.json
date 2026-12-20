@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "cussion-animation",
+	"version": "${version}",
+	"name": "Cushion Animation",
+	"description": "Subtle, frame-rate independent camera transition when sitting down on or standing up from cushions.",
+	"authors": [
+		"anicus"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/cussion-animation/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.anicus.client.CussionAnimationClient"
+		],
+		"modmenu": [
+			"com.anicus.client.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "cussion-animation.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

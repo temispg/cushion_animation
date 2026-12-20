@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "cussion-animation-test",
+  "version": "1.0.0",
+  "name": "Cushion Animation Client Tests",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "com.anicus.test.CushionClientGameTest"
+    ]
+  },
+  "depends": {
+    "cussion-animation": "*"
+  }
+}
